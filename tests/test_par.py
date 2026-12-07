@@ -6,7 +6,7 @@ from pyPreservica import *
 def test_format_families():
     par = PreservationActionRegistry()
     document = par.format_families()
-    assert len(json.loads(document)['formatFamilies']) == 237
+    assert len(json.loads(document)['formatFamilies']) == 245
 
 
 def test_format():
@@ -39,7 +39,7 @@ def test_preservation_action_type():
 def test_properties():
     par = PreservationActionRegistry()
     document = par.properties()
-    assert len(json.loads(document)['parProperties']) == 102
+    assert len(json.loads(document)['parProperties']) == 106
 
 
 def test_property():

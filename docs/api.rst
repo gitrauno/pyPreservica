@@ -241,6 +241,10 @@ This part of the documentation covers all the interfaces of pyPreservica :class:
 .. autoclass:: pyPreservica.EntityType
 .. autoclass:: pyPreservica.RelationshipDirection
 .. autoclass:: pyPreservica.IntegrityCheck
+.. autoclass:: pyPreservica.Thumbnail
+.. autoclass:: pyPreservica.Relationship
+
+
 
 
 
@@ -416,7 +420,8 @@ API for retrieving information about configuration settings.
 Reporting API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-API for generating reports about the content of the repository, such as storage usage and duplicate content.
+API for generating reports about the content of the repository, such as storage usage, duplicate content
+and unknown file formats.
 
 .. py:currentmodule:: pyPreservica
 
@@ -436,4 +441,10 @@ API for generating reports about the content of the repository, such as storage 
      :members:
 
 .. autoclass:: DuplicateFile
+     :members:
+
+.. autoclass:: UnknownFormatReport
+     :members:
+
+.. autoclass:: UnknownFormatFile
      :members:

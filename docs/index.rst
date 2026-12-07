@@ -6,6 +6,9 @@ Release v\ |version|.
 
 .. container:: badges
 
+    .. image:: https://img.shields.io/pypi/v/pyPreservica.svg?maxAge=86400
+        :target: https://pypi.org/project/pyPreservica/
+
     ..  image:: https://pepy.tech/badge/pyPreservica
         :target: https://pepy.tech/project/pyPreservica
 
@@ -32,24 +35,15 @@ This library provides classes for working with a range of the Preservica APIs.
 
 https://developers.preservica.com/api-reference
 
-This version of the documentation is for use against a Preservica 8.x-6.2 systems
+This version of the documentation is for use against a Preservica 9.4-6.2 systems.
+
 For Preservica 6.0 and 6.1 see `the previous version <https://pypreservica.readthedocs.io/en/v6.1/>`_
 
 
 pyPreservica is an open source 3rd party library and is not affiliated with `Preservica Ltd <https://preservica.com/>`_.
-There is no support for use of the library from Preservica Ltd. For support see :ref:`Support <Support>`
+There is no support for use of the library from Preservica Ltd. For support see :ref:`Support <intro:Support>`
 
 -------------------
-
-.. admonition:: **New in this release**
-
-
-    Two Interactive Reports:
-        * Storage Usage
-        * Duplicate Files
-    https://pypreservica.readthedocs.io/en/latest/reporting.html
-
-
 
 
 Quick Start Guide
@@ -81,8 +75,10 @@ Upload a file as a new asset into an existing folder:
     from pyPreservica import *
 
     upload = UploadAPI()
+
     folder_ref = "ae108c8f-b058-4228-b099-6049175d2f0c"
-    package = simple_asset_package(preservation_file="picture.tiff", parent_folder=folder_ref)
+
+    package = simple_asset_package("picture.tiff", parent_folder=folder_ref)
     upload.upload_zip_package(package)
 
 
@@ -93,6 +89,7 @@ Search the repository:
     from pyPreservica import *
 
     content = ContentAPI()
+
     for hit in content.simple_search_list("London"):
         print(hit)
 
